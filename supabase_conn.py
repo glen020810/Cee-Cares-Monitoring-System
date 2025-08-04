@@ -1,0 +1,6 @@
+from supabase import create_client, Client
+
+SUPABASE_URL = "https://koyrfkuqpaiovmflqiug.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtveXJma3VxcGFpb3ZtZmxxaXVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA5OTMyOTksImV4cCI6MjA2NjU2OTI5OX0.YMznP5_I8d2txbO0hgH2kdhvp3QpsK3cVYXC1ZGu1Q0"
+
+supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
